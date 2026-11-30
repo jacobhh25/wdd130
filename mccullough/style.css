@@ -95,10 +95,10 @@ nav a.active {
     line-height: 1.45;
 }
 
-.intro p {
-    font-size: 16px;
-    color: #f05c5c;
-    font-family: Merriweather, sans-serif;
+.intro h2 {
+    font-size: 30px;
+    color: #fac000;
+    font-family: Cinzel Decorative, sans-serif;
 }
 
 .beta-message {
@@ -129,7 +129,7 @@ nav a.active {
 
 .content-card {
     padding: 20px;
-    border: 2px solid #777;
+    border: 2px solid #8B2323;
 }
 .card-image img {
     width: 100%;
@@ -147,7 +147,7 @@ nav a.active {
 
 .content-card p {
     margin-bottom: 18px;
-    font-size: 14px;
+    font-size: 20px;
     line-height: 1.45;
     color:#f05c5c;
     font-family: Merriweather, sans-serif;
