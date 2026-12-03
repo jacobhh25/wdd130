@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WoF Nexus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="brand">
+            <img class="logo" src="images/WoF_images/WoF_logo.png" alt="WoF Nexus logo">
+            <h1>WOF NEXUS</h1>
+        </div>
+
+        <nav>
+            <a href="index.html" >HOME</a>
+            <a href="maps.html"class="active">MAPS</a>
+            <a href="create.html">CREATE</a>
+            <a href="content.html">CONTENT</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero maps-hero">
+    <div class="hero-image">
+        <img src="images/WoF_images/WoF_c1_hero.jpg"
+             alt="Map of the Wings of Fire world">
+    </div>
+</section>
+
+        <section class="map-section">
+
+            <h2>Old Map of Pyrrhia</h2>
+
+            <p class="map-instructions">
+                Select a pin to see details for that spot. Only the selected
+                pin's information is shown; select it again to hide it.
+            </p>
+
+        <div class="map-image">
+            <img src="images/WoF_images/Pyrrhia_Map_old.jpg"
+                alt="Old map of Pyrrhia">
+
+            <button class="map-pin" style="left: 28%; top: 57%;"
+                    data-location="location1">1</button>
+
+            <button class="map-pin" style="left: 45%; top: 30%;"
+                    data-location="location2">2</button>
+
+            <button class="map-pin" style="left: 58%; top: 54%;"
+                    data-location="location3">3</button>
+
+            <button class="map-pin" style="left: 52%; top: 68%;"
+                    data-location="location4">4</button>
+
+            <button class="map-pin" style="left: 30%; top: 23%;"
+                    data-location="location5">5</button>
+
+            <button class="map-pin" style="left: 24%; top: 20%;"
+                    data-location="location6">6</button>
+
+            <button class="map-pin" style="left: 72%; top: 40%;"
+                    data-location="location7">7</button>
+
+            <button class="map-pin" style="left: 78%; top: 60%;"
+                    data-location="location8">8</button>
+
+            <button class="map-pin" style="left: 40%; top: 57%;"
+                    data-location="location9">9</button>
+
+            <button class="map-pin" style="left: 55%; top: 42%;"
+                    data-location="location10">10</button>
+
+            <button class="map-pin" style="left: 30%; top: 72%;"
+                    data-location="location11">11</button>
+
+            <button class="map-pin" style="left: 65%; top: 25%;"
+                    data-location="location12">12</button>
+
+            <button class="map-pin" style="left: 25%; top: 66%;"
+                    data-location="location13">13</button>
+
+            <button class="map-pin" style="left: 72%; top: 64%;"
+                    data-location="location14">14</button>
+
+            <button class="map-pin" style="left: 44%; top: 75%;"
+                    data-location="location15">15</button>
+
+            <button class="map-pin" style="left: 73%; top: 78%;"
+                    data-location="location16">16</button>
+        </div>
+
+            <aside class="map-details" id="mapDetails">
+                <p>
+                    Select a pin on the map to see its details
+                    <strong>here.</strong>
+                </p>
+            </aside>
+
+
+    
+            <button class="coming-soon" type="button">
+                More Coming Soon
+            </button>
+
+        </section>
+    </main>
+
+    <footer>
+        <img class="footer-logo" src="images/WoF_images/WoF_logo.png" alt="WoF Nexus logo">
+
+        <p>WoF Nexus © 2026 All Rights Reserved</p>
+
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+    </footer>
+<script>
+    const mapDetails = {
+        location1: {
+            title: "Burn’s Stronghold",
+            text: "Fortress controlled by Burn during the War of SandWing Succession. Was the traditional stronghold of the SandWings under Queen Oasis. "
+        },
+
+        location2: {
+            title: "Sky Kingdom",
+            text: "It is a rugged, mountainous territory located across central and northern Pyrrhia. Home to the SkyWings, the Sky Kingdom has many cliffs, canyons, alpine valleys, and volcanic areas. Lower elevations hold temperate forests, grassy valleys, and lakes. It provides dangerous flying conditions yet has high-altitude settlements."
+        },
+
+        location3: {
+            title: "Diamond Spray Delta",
+            text: "Forms a large marshy transitional zone between kingdoms. Serves as a geographic landmark. Located where the Diamond Spray River reaches the sea.”"
+        },
+
+        location4: {
+            title: "Scavenger’s Den",
+            text: "Scavenger settlements which are found near the wetlands, forests, and rivers."
+        },
+
+        location5: {
+            title: "Ice Kingdom",
+            text: "The Ice Kingdom where frozen tundra, massive glaciers, ice cliffs, and more create a harsh terrain for dragons other than the IceWings. Extremely cold temperatures and permafrost add to the difficulty of survival for warm creatures. IceWing homes are carved into the ice."
+        },
+
+        location6: {
+            title: "Queen Glaciers Palace",
+            text: "Home of Queen Glacier located deep within the IceWing territory. Serves as the center of IceWing government and military command. "
+        },
+
+        location7: {
+            title: "Kingdom of the Sea",
+            text: "Home to the SeaWings, the kingdom's territory is mostly made up of small rocky, sandy, and tropical islands scattered across blue-green seas. It is warm, rainy, and prone to hurricanes, carrying the constant smell of salty sea air. Tall sea cliffs separate the kingdom from the Sky Kingdom to the north, while sandy beaches divide the ocean from the Mud Kingdom's forests. Beneath the waves, the sea floor features vibrant coral reefs, kelp forests, underwater caves, and deep canyons"
+        },
+
+        location8: {
+            title: "Scavenger’s Den",
+            text: "Scavenger settlements which are found near the wetlands, forests, and rivers."
+        },
+
+        location9: {
+            title: "Under the Mountain",
+            text: "Hidden cave complex where the Dragonets of Destiny were raised by the Talons of Peace"
+        },
+
+        location10: {
+            title: "Diamond Spray River",
+            text: "Runs from the Sky Kingdom toward the eastern coasts. It acts as a natural geographic boundary between regions. It feeds into the Diamond Spray Delta."
+        },
+
+        location11: {
+            title: "Scorpion Den",
+            text: "Major desert settlement known for being outside normal royal control. It’s a gathering place for merchants, thieves, and outcasts. Located near the edge of the Sand Kingdom"
+        },
+
+        location12: {
+            title: "Queen Scarlet’s Palace",
+            text: "Home of the SkyWings under the rule of Queen Scarlet. Has the infamous SkyWing arena meant for Queen Scarlet’s prisoners"
+        },
+
+        location13: {
+            title: "Kingdom of Sand",
+            text: "The Kingdom of Sand is the vast, hot, and arid desert territory of the SandWings on the southwestern continent of Pyrrhia. It holds oasis, dry canyons, and rocky badlands. Harsh heat scorches the sands with little water to provide refuge. Most of the dessert in uninhabited."
+        },
+
+        location14: {
+            title: "Mud Kingdom",
+            text: "Home to the MudWings, the Mud Kingdom is filled with swamps, marshes, mudflats, and river deltas. These areas hold high humidity, thick vegetation and weeds, and many large, interconnected waterways"
+        },
+
+        location15: {
+            title: "Jade Mountain",
+            text: "ne of the largest mountains in Pyrrhia. It serves as a prominent landmark near the center of the continent."
+        },
+
+        location16: {
+            title: "Rainforest Kingdom",
+            text: "The Rainforest Kingdom, home to the RainWings, is a dense tropical rainforest. It’s covered with thick vines, Giant trees, swamps, and many animals. It’s known to be warm and full of moisture, perfect for animals and vegetation/fruit to grow and thrive."
+        }
+    };
+
+    const pins = document.querySelectorAll(".map-pin");
+    const detailsBox = document.querySelector("#mapDetails");
+
+    pins.forEach(function(pin) {
+        pin.addEventListener("click", function() {
+            const location = pin.dataset.location;
+
+            if (pin.classList.contains("selected")) {
+                detailsBox.innerHTML = `
+                    <p>
+                        Select a pin on the map to see its details
+                        <strong>here.</strong>
+                    </p>
+                `;
+
+                pin.classList.remove("selected");
+            } else {
+                pins.forEach(function(otherPin) {
+                    otherPin.classList.remove("selected");
+                });
+
+                detailsBox.innerHTML = `
+                    <h3>${mapDetails[location].title}</h3>
+                    <p>${mapDetails[location].text}</p>
+                `;
+
+                pin.classList.add("selected");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

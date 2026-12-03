@@ -31,31 +31,30 @@ body {
 
 .logo,
 .footer-logo {
-    width: 78px;
-    height: 78px;
+    width: 120px;
+    height: 120px;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #555;
-    background-color: white;
     border: 2px solid #777;
     font-size: 13px;
 }
 
 .brand h1 {
-    font-size: 18px;
+    font-size: 35px;
     color: #fac000;
     font-family: Cinzel Decorative, sans-serif;
 }
 
 nav {
     display: flex;
-    gap: 8px;
+    gap: 70px;
 }
 
 nav a {
     min-width: 120px;
-    padding: 12px 25px;
+    padding: 12px 40px;
     text-align: center;
     color: #222;
     text-decoration: none;
@@ -105,7 +104,7 @@ nav a.active {
     width: fit-content;
     margin: 22px auto 0;
     padding: 10px 15px;
-    border: 2px dotted #777;
+    border: 2px solid #f05c5c;
     font-size: 13px;
     color: #f05c5c;
 }
@@ -210,4 +209,277 @@ footer p{
         flex-wrap: wrap;
         text-align: center;
     }
+}
+
+
+
+
+
+
+/* Start of child 1 css */
+.maps-hero {
+    height: 630px;
+}
+
+.maps-hero .hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+ .map-section {
+    padding: 140px 5% 70px;
+    background-color: #2d2418;
+}
+
+.map-section h2 {
+    margin-bottom: 20px;
+    color: #c19a49;
+    font-family: "Cinzel Decorative", sans-serif;
+    font-size: 30px;
+}
+
+.map-instructions {
+    margin-bottom: 25px;
+    color: #f4ecd8;
+    font-size: 15px;
+}
+
+.map-layout {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+.map-box {
+    min-height: 0;
+    padding: 20px;
+    border: 2px solid #556b2f;
+    background-color: #1e1e1e;
+}
+
+.map-box img {
+    width: 100%;
+    height: 100%;
+    max-height: 470px;
+    display: block;
+    object-fit: contain;
+}
+
+.map-details {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    text-align: center;
+    color: #f4ecd8;
+    background-color: #573304;
+    border: 2px solid #556b2f;
+}
+
+.map-details p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.map-details strong {
+    color: #fac000;
+}
+
+.coming-soon {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 20px;
+    color: white;
+    background-color: #333;
+    border: 2px solid #fac000;
+    cursor: pointer;
+    font-family: Merriweather, sans-serif;
+}
+
+.coming-soon:hover {
+    background-color: #555;
+}
+
+
+
+.map-image {
+    position: relative;
+    width: 100%;
+}
+
+.map-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.map-pin {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 28px;
+    height: 28px;
+    border: 2px solid #111;
+    border-radius: 50%;
+    color: white;
+    background-color: #8B2323;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.map-pin:hover,
+.map-pin.selected {
+    color: #111;
+    background-color: #fac000;
+}
+
+
+
+
+
+
+
+/* Start of aditional child 2 css */
+.create-hero {
+    height: 630px;
+}
+
+.create-hero .hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.create-section {
+    padding: 140px 5% 70px;
+    background-color: #251537;
+}
+
+.character-form {
+    max-width: 610px;
+    margin: 0 auto;
+    padding: 28px;
+    border: 3px solid #c85a54;
+    background-color: #7a4de0;
+}
+
+.top-fields {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr .7fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    color: #fac000;
+    font-family: "Cinzel Decorative", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    padding: 10px;
+    color: #111;
+    background-color: white;
+    border: 2px solid #fac000;
+    font-family: Merriweather, sans-serif;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+#appearance {
+    min-height: 100px;
+}
+
+#backstory {
+    min-height: 135px;
+}
+
+.strength-weakness {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.image-upload {
+    min-height: 110px;
+    padding: 15px;
+    border: 2px solid #fac000;
+    background-color: #f5f5f5;
+}
+
+.image-upload input {
+    border: none;
+    padding: 5px 0;
+}
+
+.image-upload p {
+    color: #777;
+    font-size: 13px;
+    text-align: center;
+}
+
+.save-button,
+.features-button {
+    padding: 12px 22px;
+    color: white;
+    background-color: #333;
+    border: none;
+    font-family: Merriweather, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.save-button:hover,
+.features-button:hover {
+    background-color: #8B2323;
+}
+
+.features-button {
+    display: block;
+    margin: 35px auto 0;
+    border: 2px solid #fac000;
+}
+
+@media (max-width: 700px) {
+    .top-fields,
+    .strength-weakness {
+        grid-template-columns: 1fr;
+    }
+
+    .character-form {
+        padding: 20px;
+    }
+}
+
+#imagePreview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+#imagePreview img {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #777;
+    object-fit: cover;
 }
