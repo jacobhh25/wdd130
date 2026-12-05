@@ -39,59 +39,60 @@
                 Select a pin to see details for that spot. Only the selected
                 pin's information is shown; select it again to hide it.
             </p>
+    <div class="map-layout">
 
-        <div class="map-image">
-            <img src="images/WoF_images/Pyrrhia_Map_old.jpg"
-                alt="Old map of Pyrrhia">
+            <div class="map-image">
+                <img src="images/WoF_images/Pyrrhia_Map_old.jpg"
+                    alt="Old map of Pyrrhia">
 
-            <button class="map-pin" style="left: 28%; top: 57%;"
-                    data-location="location1">1</button>
+                <button class="map-pin" style="left: 28%; top: 57%;"
+                        data-location="location1">1</button>
 
-            <button class="map-pin" style="left: 45%; top: 30%;"
-                    data-location="location2">2</button>
+                <button class="map-pin" style="left: 45%; top: 30%;"
+                        data-location="location2">2</button>
 
-            <button class="map-pin" style="left: 58%; top: 54%;"
-                    data-location="location3">3</button>
+                <button class="map-pin" style="left: 58%; top: 54%;"
+                        data-location="location3">3</button>
 
-            <button class="map-pin" style="left: 52%; top: 68%;"
-                    data-location="location4">4</button>
+                <button class="map-pin" style="left: 52%; top: 68%;"
+                        data-location="location4">4</button>
 
-            <button class="map-pin" style="left: 30%; top: 23%;"
-                    data-location="location5">5</button>
+                <button class="map-pin" style="left: 30%; top: 23%;"
+                        data-location="location5">5</button>
 
-            <button class="map-pin" style="left: 24%; top: 20%;"
-                    data-location="location6">6</button>
+                <button class="map-pin" style="left: 24%; top: 20%;"
+                        data-location="location6">6</button>
 
-            <button class="map-pin" style="left: 72%; top: 40%;"
-                    data-location="location7">7</button>
+                <button class="map-pin" style="left: 72%; top: 40%;"
+                        data-location="location7">7</button>
 
-            <button class="map-pin" style="left: 78%; top: 60%;"
-                    data-location="location8">8</button>
+                <button class="map-pin" style="left: 78%; top: 60%;"
+                        data-location="location8">8</button>
 
-            <button class="map-pin" style="left: 40%; top: 57%;"
-                    data-location="location9">9</button>
+                <button class="map-pin" style="left: 40%; top: 57%;"
+                        data-location="location9">9</button>
 
-            <button class="map-pin" style="left: 55%; top: 42%;"
-                    data-location="location10">10</button>
+                <button class="map-pin" style="left: 55%; top: 42%;"
+                        data-location="location10">10</button>
 
-            <button class="map-pin" style="left: 30%; top: 72%;"
-                    data-location="location11">11</button>
+                <button class="map-pin" style="left: 30%; top: 72%;"
+                        data-location="location11">11</button>
 
-            <button class="map-pin" style="left: 65%; top: 25%;"
-                    data-location="location12">12</button>
+                <button class="map-pin" style="left: 65%; top: 25%;"
+                        data-location="location12">12</button>
 
-            <button class="map-pin" style="left: 25%; top: 66%;"
-                    data-location="location13">13</button>
+                <button class="map-pin" style="left: 25%; top: 66%;"
+                        data-location="location13">13</button>
 
-            <button class="map-pin" style="left: 72%; top: 64%;"
-                    data-location="location14">14</button>
+                <button class="map-pin" style="left: 72%; top: 64%;"
+                        data-location="location14">14</button>
 
-            <button class="map-pin" style="left: 44%; top: 75%;"
-                    data-location="location15">15</button>
+                <button class="map-pin" style="left: 44%; top: 75%;"
+                        data-location="location15">15</button>
 
-            <button class="map-pin" style="left: 73%; top: 78%;"
-                    data-location="location16">16</button>
-        </div>
+                <button class="map-pin" style="left: 73%; top: 78%;"
+                        data-location="location16">16</button>
+            </div>
 
             <aside class="map-details" id="mapDetails">
                 <p>
@@ -99,7 +100,7 @@
                     <strong>here.</strong>
                 </p>
             </aside>
-
+        </div>
 
     
             <button class="coming-soon" type="button">
@@ -119,87 +120,161 @@
     </footer>
 <script>
     const mapDetails = {
-        location1: {
-            title: "Burn’s Stronghold",
-            text: "Fortress controlled by Burn during the War of SandWing Succession. Was the traditional stronghold of the SandWings under Queen Oasis. "
-        },
+    location1: {
+        title: "Burn's Stronghold",
+        image: "images/WoF_images/WoF_c1_burns_strongold.jpg",
+        points: [
+            "Fortress controlled by Burn.",
+            "Traditional stronghold of the SandWings.",
+            "Important location during the War of SandWing Succession."
+        ]
+    },
 
-        location2: {
-            title: "Sky Kingdom",
-            text: "It is a rugged, mountainous territory located across central and northern Pyrrhia. Home to the SkyWings, the Sky Kingdom has many cliffs, canyons, alpine valleys, and volcanic areas. Lower elevations hold temperate forests, grassy valleys, and lakes. It provides dangerous flying conditions yet has high-altitude settlements."
-        },
+    location2: {
+        title: "Sky Kingdom",
+        image: "images/WoF_images/WoF_c1_sky_kingdom.jpg",
+        points: [
+            "Home of the SkyWings.",
+            "Contains mountains, cliffs, canyons, and valleys.",
+            "Located in central and northern Pyrrhia."
+        ]
+    },
 
-        location3: {
-            title: "Diamond Spray Delta",
-            text: "Forms a large marshy transitional zone between kingdoms. Serves as a geographic landmark. Located where the Diamond Spray River reaches the sea.”"
-        },
+    location3: {
+        title: "Diamond Spray Delta",
+        points: [
+            "A large marshy area.",
+            "Located where the Diamond Spray River meets the sea.",
+            "Acts as a geographic landmark between kingdoms."
+        ]
+    },
 
-        location4: {
-            title: "Scavenger’s Den",
-            text: "Scavenger settlements which are found near the wetlands, forests, and rivers."
-        },
+    location4: {
+        title: "Scavenger's Den",
+        points: [
+            "A settlement occupied by scavengers.",
+            "Located near wetlands, forests, and rivers.",
+            "Scavengers are the humans of Pyrrhia."
+        ]
+    },
 
-        location5: {
-            title: "Ice Kingdom",
-            text: "The Ice Kingdom where frozen tundra, massive glaciers, ice cliffs, and more create a harsh terrain for dragons other than the IceWings. Extremely cold temperatures and permafrost add to the difficulty of survival for warm creatures. IceWing homes are carved into the ice."
-        },
+    location5: {
+        title: "Ice Kingdom",
+        image: "images/WoF_images/WoF_c1_ice_kingdom.jpg",
+        points: [
+            "Home of the IceWings.",
+            "Contains frozen tundra, glaciers, and ice cliffs.",
+            "The kingdom has extremely cold temperatures."
+        ]
+    },
 
-        location6: {
-            title: "Queen Glaciers Palace",
-            text: "Home of Queen Glacier located deep within the IceWing territory. Serves as the center of IceWing government and military command. "
-        },
+    location6: {
+        title: "Queen Glacier's Palace",
+        image: "images/WoF_images/WoF_c1_queen_glaciers_palace.jpg",
+        points: [
+            "Home of Queen Glacier.",
+            "Located deep within the Ice Kingdom.",
+            "Center of IceWing government and military command."
+        ]
+    },
 
-        location7: {
-            title: "Kingdom of the Sea",
-            text: "Home to the SeaWings, the kingdom's territory is mostly made up of small rocky, sandy, and tropical islands scattered across blue-green seas. It is warm, rainy, and prone to hurricanes, carrying the constant smell of salty sea air. Tall sea cliffs separate the kingdom from the Sky Kingdom to the north, while sandy beaches divide the ocean from the Mud Kingdom's forests. Beneath the waves, the sea floor features vibrant coral reefs, kelp forests, underwater caves, and deep canyons"
-        },
+    location7: {
+        title: "Kingdom of the Sea",
+        image: "images/WoF_images/WoF_c1_kingdom_of_sea.jpg",
+        points: [
+            "Home of the SeaWings.",
+            "Includes islands, coral reefs, and underwater caves.",
+            "The kingdom is surrounded by blue-green water."
+        ]
+    },
 
-        location8: {
-            title: "Scavenger’s Den",
-            text: "Scavenger settlements which are found near the wetlands, forests, and rivers."
-        },
+    location8: {
+        title: "Scavenger's Den",
+        points: [
+            "A settlement occupied by scavengers.",
+            "Located near forests and waterways.",
+            "Provides a place for scavengers to live and gather."
+        ]
+    },
 
-        location9: {
-            title: "Under the Mountain",
-            text: "Hidden cave complex where the Dragonets of Destiny were raised by the Talons of Peace"
-        },
+    location9: {
+        title: "Under the Mountain",
+        points: [
+            "A hidden cave complex.",
+            "The Dragonets of Destiny were raised here.",
+            "Controlled by the Talons of Peace."
+        ]
+    },
 
-        location10: {
-            title: "Diamond Spray River",
-            text: "Runs from the Sky Kingdom toward the eastern coasts. It acts as a natural geographic boundary between regions. It feeds into the Diamond Spray Delta."
-        },
+    location10: {
+        title: "Diamond Spray River",
+        points: [
+            "Runs from the Sky Kingdom toward the eastern coast.",
+            "Acts as a natural boundary between regions.",
+            "Flows into the Diamond Spray Delta."
+        ]
+    },
 
-        location11: {
-            title: "Scorpion Den",
-            text: "Major desert settlement known for being outside normal royal control. It’s a gathering place for merchants, thieves, and outcasts. Located near the edge of the Sand Kingdom"
-        },
+    location11: {
+        title: "Scorpion Den",
+        image: "images/WoF_images/WoF_c1_scorpion_den.jpg",
+        points: [
+            "A major settlement in the Kingdom of Sand.",
+            "Known as a gathering place for merchants and outcasts.",
+            "Located outside normal royal control."
+        ]
+    },
 
-        location12: {
-            title: "Queen Scarlet’s Palace",
-            text: "Home of the SkyWings under the rule of Queen Scarlet. Has the infamous SkyWing arena meant for Queen Scarlet’s prisoners"
-        },
+    location12: {
+        title: "Queen Scarlet's Palace",
+        image: "images/WoF_images/WoF_c1_queen_scarlets_palace.jpg",
+        points: [
+            "Home of Queen Scarlet.",
+            "Located in the Sky Kingdom.",
+            "Contains the infamous SkyWing arena."
+        ]
+    },
 
-        location13: {
-            title: "Kingdom of Sand",
-            text: "The Kingdom of Sand is the vast, hot, and arid desert territory of the SandWings on the southwestern continent of Pyrrhia. It holds oasis, dry canyons, and rocky badlands. Harsh heat scorches the sands with little water to provide refuge. Most of the dessert in uninhabited."
-        },
+    location13: {
+        title: "Kingdom of Sand",
+        image: "images/WoF_images/WoF_c1_kingdom_of_sand.jpg",
+        points: [
+            "Home of the SandWings.",
+            "Contains deserts, dry canyons, and rocky badlands.",
+            "The region has intense heat and very little water."
+        ]
+    },
 
-        location14: {
-            title: "Mud Kingdom",
-            text: "Home to the MudWings, the Mud Kingdom is filled with swamps, marshes, mudflats, and river deltas. These areas hold high humidity, thick vegetation and weeds, and many large, interconnected waterways"
-        },
+    location14: {
+        title: "Mud Kingdom",
+        image: "images/WoF_images/WoF_c1_mud_kingdom.jpg",
+        points: [
+            "Home of the MudWings.",
+            "Contains swamps, marshes, and river deltas.",
+            "The kingdom has thick vegetation and many waterways."
+        ]
+    },
 
-        location15: {
-            title: "Jade Mountain",
-            text: "ne of the largest mountains in Pyrrhia. It serves as a prominent landmark near the center of the continent."
-        },
+    location15: {
+        title: "Jade Mountain",
+        image: "images/WoF_images/WoF_c1_jade_mountain.jpg",
+        points: [
+            "One of the largest mountains in Pyrrhia.",
+            "Located near the center of the continent.",
+            "Later became the location of Jade Mountain Academy."
+        ]
+    },
 
-        location16: {
-            title: "Rainforest Kingdom",
-            text: "The Rainforest Kingdom, home to the RainWings, is a dense tropical rainforest. It’s covered with thick vines, Giant trees, swamps, and many animals. It’s known to be warm and full of moisture, perfect for animals and vegetation/fruit to grow and thrive."
-        }
-    };
-
+    location16: {
+        title: "Rainforest Kingdom",
+        image: "images/WoF_images/WoF_c1_rainforest_kingdom.jpg",
+        points: [
+            "Home of the RainWings.",
+            "Contains thick vines, giant trees, and swamps.",
+            "The warm and wet climate supports many plants and animals."
+        ]
+    }
+};
     const pins = document.querySelectorAll(".map-pin");
     const detailsBox = document.querySelector("#mapDetails");
 
@@ -222,8 +297,21 @@
                 });
 
                 detailsBox.innerHTML = `
+                    <img 
+                        class="location-image"
+                        src="${mapDetails[location].image}"
+                        alt="${mapDetails[location].title}"
+                    >
+
                     <h3>${mapDetails[location].title}</h3>
-                    <p>${mapDetails[location].text}</p>
+
+                    <ul class="location-points">
+                        ${mapDetails[location].points
+                            .map(function(point) {
+                                return `<li>${point}</li>`;
+                            })
+                            .join("")}
+                    </ul>
                 `;
 
                 pin.classList.add("selected");
