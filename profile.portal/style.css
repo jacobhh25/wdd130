@@ -237,3 +237,35 @@ a:hover {
 .portal-button:hover {
     background-color: #082d70;
 }
+
+.child-content {
+    max-width: 850px;
+    margin: 0 auto 80px;
+}
+
+.content-block {
+    margin-bottom: 35px;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    box-shadow: 3px 3px 0 black;
+}
+
+.content-block h2 {
+    margin-bottom: 20px;
+    color: #002DA3;
+    font-size: 28px;
+}
+
+.content-block p {
+    margin: 12px auto;
+    color: #454545;
+    font-size: 18px;
+    line-height: 1.5;
+}
+.content-block p a {
+    color: #002DA3;
+    text-decoration: underline;
+}
